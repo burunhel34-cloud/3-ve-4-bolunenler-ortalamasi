@@ -3,13 +3,18 @@ import java.util.Scanner;
 public class main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-        double c; int a, b;
-        System.out.println("1. degeri giriniz : ");
+        double a,b,c,d;
+        System.out.println("Km degerini giriniz : ");
         a = input.nextInt();
-        System.out.println("2. degeri giriniz : ");
-        b = input.nextInt();
-        c = Math.sqrt((a*a)+(b*b));
-        System.out.println(c);
+        b = 2.20;
+        c = a*b;
+        d = 10;
+        if (c>20){
+            System.out.println(c+d);
+        }
+        else if (c<20){
+            System.out.println(c=20);
+        }
 
     }
 }
