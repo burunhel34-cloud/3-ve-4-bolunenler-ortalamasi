@@ -3,31 +3,34 @@ import java.util.Scanner;
 public class main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-        double elma, armut, domates, muz, patlican, toplam, kg;
 
-        System.out.print("Elma kac kilo ? : ");
-        kg  = input.nextDouble();
-        elma = kg * 3.67;
+        int a, b, c;
 
-        System.out.print("Armut kac kilo ? : ");
-        kg  = input.nextDouble();
-        armut = kg * 2.14;
+        System.out.print("ilk sayiyi giriniz : ");
+        a = input.nextInt();
+        System.out.print("ikinci sayiyi giriniz : ");
+        b = input.nextInt();
 
-        System.out.print("Domates kac kilo ? : ");
-        kg  = input.nextDouble();
-        domates = kg * 1.11;
+        System.out.println("islem secimi yapiniz : "+"\n1-toplama"+"\n2-cikarma"+"\n3-carpma"+"\n4-bolme");
+        c=input.nextInt();
+        switch(c){
+            case 1:
+                System.out.println("toplama icin : " + ((a+b)));
+                break;
+                case 2:
+                    System.out.println("cikarma icin : " + (a-b));
+                    break;
+                    case 3:
+                        System.out.println("carpma icin : " + (a*b));
+                        break;
+                        case 4:
+                            System.out.println("bolme icin : " + (a/b));
+                            break;
+        }
 
-        System.out.print("Muz kac kilo ? : ");
-        kg  = input.nextDouble();
-        muz = kg*0.95;
 
-        System.out.print("Patlican kac kilo ? : ");
-        kg  = input.nextDouble();
-        patlican = kg*5.00;
 
-        toplam = (elma+armut+domates+muz+patlican);
 
-        System.out.println("Toplam Tutar : " + toplam);
 
 
 
