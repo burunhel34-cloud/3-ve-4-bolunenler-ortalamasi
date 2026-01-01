@@ -3,24 +3,39 @@ import java.util.Scanner;
 public class main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-        int sicaklik;
-        System.out.println("hava sicakli nedir ?");
-        sicaklik = input.nextInt();
+        int a,b,c;
 
-        if (sicaklik <= 5){
-            System.out.println("kayak yapmak icin musait bir gun");
-        }else if (sicaklik < 25) {
-            if (sicaklik > 5 && sicaklik <= 15) {
-                System.out.println("sinema icin super bir gun");
+
+        System.out.println("birinci degeri giriniz");
+        a = input.nextInt();
+        System.out.println("ikinci degeri giriniz");
+        b = input.nextInt();
+        System.out.println("ucuncu degeri giriniz");
+        c = input.nextInt();
+
+        if (a<b && a<c){
+            if (b<c){
+                System.out.println("a>b>c");
+            }else {
+                System.out.println("a>c>b");
             }
-        if (sicaklik >= 15 && sicaklik < 25) {
-            System.out.println("piknik icin super bir gun");
+        }else if (b<a && b<c){
+            if (a<c){
+                System.out.println("b>a>c");
+            }else {
+                System.out.println("b>c>a");
+            }
+        }else {
+            if (a<b){
+                System.out.println("c>a>b");
+            }else {
+                System.out.println("c>b>a");
+            }
         }
 
-        }
-        else {
-            System.out.println("yuzmek icin guzel bir gun");
-        }
 
+
+
+        }
     }
-}
+
