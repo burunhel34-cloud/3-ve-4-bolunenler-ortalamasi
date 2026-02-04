@@ -4,27 +4,26 @@ public class main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        int a;
-        System.out.println("Yil giriniz: ");
-        a = input.nextInt();
+        System.out.print("lutfen sayi giriniz :");
 
-        if (a % 400 == 0) {
-            System.out.println(a + " girdiginiz yil artik yildir !");
-        } else if (a % 100 == 0) {
-            System.out.println(a + " girdiginiz yil artik yil degildir !");
-        } else if (a % 4 == 0) {
-            System.out.println(a + " girdiginiz yil artik yildir !");
-        } else {
-            System.out.println(a + " girdiginiz yil degildir !");
+        int sayi = input.nextInt();
+        int sayac =0;
+        double toplam = 0;
+        double sonuc;
+
+        for (int i = 0; i <= sayi; i++) {
+            if (i % 3 == 0 || i % 4 == 0) {
+                toplam += i;
+                sayac++;
+            }
         }
-
-
-
-
-
-
+            if (sayac != 0) {
+                sonuc = toplam / sayac;
+                System.out.println(sonuc);
+        }   else {
+                System.out.println("hata !");
+            }
 
 
     }
 }
-
